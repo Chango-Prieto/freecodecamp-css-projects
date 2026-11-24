@@ -11,3 +11,7 @@ input:focus, textarea:focus {
     outline: none;
 }
 
+button:hover {
+    background-color: orangered;
+}
+
