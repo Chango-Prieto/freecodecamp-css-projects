@@ -6,3 +6,8 @@ input:valid, select:valid, textarea:valid {
     border-color: green;
 }
 
+input:focus, textarea:focus {
+    border-color: purple;
+    outline: none;
+}
+
