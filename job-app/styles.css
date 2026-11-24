@@ -2,3 +2,7 @@ input:invalid, select:invalid, textarea:invalid {
     border-color: red;
 }
 
+input:valid, select:valid, textarea:valid {
+    border-color: green;
+}
+
