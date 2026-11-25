@@ -24,3 +24,7 @@ button:hover {
 .radio-group input[type="radio"]:checked + label {
     color: purple;   
 }
+
+input:first-of-type {
+    border-radius: 15px 50ox 30px 5px;
+}
