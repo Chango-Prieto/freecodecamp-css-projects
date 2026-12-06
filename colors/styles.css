@@ -19,3 +19,7 @@ body {
     background-color: violet;
 }
 
+.color4 {
+    background-color: hsl(135, 100%, 65%);
+}
+
