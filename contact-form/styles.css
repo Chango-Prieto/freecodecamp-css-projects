@@ -16,3 +16,8 @@ label {
     color: #0a0a0a;
     margin: auto;
 }
+
+input, textarea {
+    width: auto;
+    
+}
