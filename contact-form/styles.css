@@ -18,6 +18,7 @@ label {
 }
 
 input, textarea {
-    width: auto;
+    width: 100%;
+    padding: 3px;
     
 }
