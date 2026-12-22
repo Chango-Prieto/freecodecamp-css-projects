@@ -1,3 +1,4 @@
 input[type="checkbox"] {
     appearance: none;
+    border: 2px solid orange;
 }
