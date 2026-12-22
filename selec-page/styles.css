@@ -13,5 +13,5 @@ input[type="checkbox"]:checked::after {
 
 input[type="checkbox"]:checked {
     background-color: #f1f1f1;
-    
+    border-color: blue;
 }
